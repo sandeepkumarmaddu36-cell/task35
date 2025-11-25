@@ -1,0 +1,16 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+  background: #f8f9fa;
+}
+
+/* Ensure content doesn't get hidden behind fixed header */
+.main-content > * {
+  padding-top: 0;
+}
